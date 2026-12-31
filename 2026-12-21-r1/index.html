@@ -133,6 +133,10 @@ const pagina = async privada => {
   // Para Slackers: la portada lee el report de una raid con esto. La llave no sale de aquí, solo la función que abre una raid
   const M = "/*PAG" + "INA*/", F = "/*FI" + "N*/";
   window.ratLogin = LOGIN; // los logs externos de Comparar kills se piden al mismo login
+  // Quien ha abierto la web tiene la llave: con esto lo demuestra al login sin mandarla, y pide logs externos sin pasar por Discord
+  window.ratPrueba = async id => {const t = new TextEncoder().encode("ratometro caja "), b = de64(privada), u = new Uint8Array(t.length + b.length); u.set(t); u.set(b, t.length);
+    const h = await crypto.subtle.importKey("raw", await crypto.subtle.digest("SHA-256", u), {name: "HMAC", hash: "SHA-256"}, false, ["sign"]);
+    return `clave.${id}.` + btoa(String.fromCharCode(...new Uint8Array(await crypto.subtle.sign("HMAC", h, new TextEncoder().encode(id))))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "")};
   window.abreRaid = async f => {const h = await (await fetch(f + "/index.html", {cache: "no-cache"})).text(), a = h.indexOf(M), b = h.indexOf(F, a); if (a < 0 || b < 0) throw new Error(f); const P = JSON.parse(h.slice(a + M.length, b)); return descifra(P.p, await claveDe(P.p, llave))};
   const R = await Promise.all(PAG.raids.map(async r => ({...JSON.parse(await descifra(r, await claveDe(r, llave))), f: r.f, t: r.t, l: r.l})));
   const LL = Object.assign({}, ...await Promise.all((PAG.jl || []).map(async r => JSON.parse(await descifra(r, await claveDe(r, llave)))))); // la llave del perfil de cada jugador, para compartirlo
