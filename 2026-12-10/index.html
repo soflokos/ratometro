@@ -131,7 +131,7 @@ const pagina = async privada => {
   const M = "/*PAG" + "INA*/", F = "/*FI" + "N*/";
   window.ratLogin = LOGIN; // los logs externos de Comparar kills se piden al mismo login
   window.abreRaid = async f => {const h = await (await fetch(f + "/index.html", {cache: "no-cache"})).text(), a = h.indexOf(M), b = h.indexOf(F, a); if (a < 0 || b < 0) throw new Error(f); const P = JSON.parse(h.slice(a + M.length, b)); return descifra(P.p, await claveDe(P.p, llave))};
-  const R = await Promise.all(PAG.raids.map(async r => ({...JSON.parse(await descifra(r, await claveDe(r, llave))), f: r.f, t: r.t})));
+  const R = await Promise.all(PAG.raids.map(async r => ({...JSON.parse(await descifra(r, await claveDe(r, llave))), f: r.f, t: r.t, l: r.l})));
   const LL = Object.assign({}, ...await Promise.all((PAG.jl || []).map(async r => JSON.parse(await descifra(r, await claveDe(r, llave)))))); // la llave del perfil de cada jugador, para compartirlo
   return html.replace('"@@RAIDS@@"', () => JSON.stringify(R).replace(/</g, "\\u003c")).replace('"@@LLAVES@@"', () => JSON.stringify(LL).replace(/</g, "\\u003c"));
 };
