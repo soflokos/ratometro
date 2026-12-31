@@ -1,7 +1,31 @@
-© 2026 Bladorz · NO GNOMO. Todos los derechos reservados.
+© 2026 Bladorz. All rights reserved.
 
-No se permite copiar, modificar ni volver a publicar el diseño, el logo, los
-textos ni el código de esta web sin permiso.
+You may not copy, modify or republish the design, logo, texts or code of this website without permission, except for the StatiCrypt code, which has its own license (below).
 
-World of Warcraft es una marca de Blizzard Entertainment. Esta web es de fans y
-no tiene relación con Blizzard Entertainment ni con Warcraft Logs.
+World of Warcraft is a trademark of Blizzard Entertainment. This is a fan website and is not affiliated with Blizzard Entertainment, Warcraft Logs or Umbral Market. Raid data comes from Warcraft Logs and prices come from Umbral Market; they belong to their respective owners.
+
+Third-party code
+
+The entry screen uses StatiCrypt 3.5.4 (https://github.com/robinmoisson/staticrypt), under the following license:
+
+MIT License
+
+Copyright (c) 2017 Robin Moisson
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
